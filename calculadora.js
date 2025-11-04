@@ -2,10 +2,6 @@ const input = require("prompt-sync")();
 
 import {sumar, restar, multiplicar, dividir} from "./operaciones.js";
 
-
-
-
-
 let sum = sumar(56, 5);
 let resta = restar(7, 5);
 let multiplica = multiplicar(3, 6);
